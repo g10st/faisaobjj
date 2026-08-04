@@ -1,0 +1,7 @@
+# Claude Code (configuração local)
+.claude/
+
+# OneDrive / Windows
+.thumbnail
+Thumbs.db
+desktop.ini
