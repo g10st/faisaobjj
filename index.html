@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faisão BJJ Amarante — Jiu-jitsu para todos</title>
+<meta name="description" content="Academia de jiu-jitsu em Amarante com um programa inclusivo para crianças no espectro do autismo. Turmas dos 2 anos ao adulto. Marca a tua aula experimental.">
+<meta name="theme-color" content="#0d0a09">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Faisão BJJ Amarante — Jiu-jitsu para todos">
+<meta property="og:description" content="Disciplina, comunidade e crescimento no tatame. Uma academia com propósito, aberta a todas as idades.">
+<meta property="og:url" content="https://g10st.github.io/faisaobjj/">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#0d0a09">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0d0a09"/>
+    <circle cx="600" cy="330" r="150" fill="none" stroke="#e8501e" stroke-width="14"/>
+    <text x="600" y="372" font-family="Arial Black, sans-serif" font-size="150" font-weight="900" fill="#e8501e" text-anchor="middle">F</text>
+    <text x="600" y="560" font-family="Arial Black, sans-serif" font-size="78" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">FAISÃO BJJ</text>
+    <text x="600" y="620" font-family="Arial, sans-serif" font-size="30" fill="#9d9288" text-anchor="middle" letter-spacing="8">AMARANTE · PORTUGAL</text>
+  </svg>
+</template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#0d0a09;color:#f3ede6;font-family:'Barlow',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:#e8501e;color:#fff}
+  @keyframes heroUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes riseSm{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+  @media (max-width:760px){.nav-links{display:none!important}}
+  @media (min-width:761px){.nav-burger{display:none!important}.mobile-menu{display:none!important}}
+  .gal{display:flex;flex-direction:column;gap:10px}
+  .gal-row{display:flex;gap:10px}
+  .gal-tile{overflow:hidden;border-radius:14px}
+  .gal-tile img{width:100%;height:100%;object-fit:cover;display:block}
+  @media (max-width:700px){.gal-row{flex-direction:column}.gal-tile{flex:none!important;width:100%}}
+</style>
+</helmet>
+
+<div style="position:relative;width:100%;overflow-x:hidden">
+
+  <!-- ============ NAV ============ -->
+  <nav style="position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:{{ navBg }};backdrop-filter:blur(14px);border-bottom:1px solid {{ navBorder }};transition:background .35s ease,border-color .35s ease">
+    <a href="#top" style="display:flex;align-items:center;gap:11px;text-decoration:none">
+      <img src="assets/logo.png" alt="Faisão BJJ" style="width:40px;height:40px;border-radius:50%;display:block">
+      <span style="font-family:'Anton',sans-serif;font-size:20px;letter-spacing:.04em;color:#fff;line-height:1">FAISÃO<span style="color:#e8501e">BJJ</span></span>
+    </a>
+    <div class="nav-links" style="display:flex;align-items:center;gap:30px">
+      <a href="#projeto" style="font-family:'Oswald',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:.13em;text-transform:uppercase;color:#cfc6bd;text-decoration:none">Projeto</a>
+      <a href="#modalidades" style="font-family:'Oswald',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:.13em;text-transform:uppercase;color:#cfc6bd;text-decoration:none">Modalidades</a>
+      <a href="#horarios" style="font-family:'Oswald',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:.13em;text-transform:uppercase;color:#cfc6bd;text-decoration:none">Horários</a>
+      <a href="#conquistas" style="font-family:'Oswald',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:.13em;text-transform:uppercase;color:#cfc6bd;text-decoration:none">Conquistas</a>
+      <a href="#contacto" style="font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-decoration:none;background:#e8501e;padding:11px 20px;border-radius:100px">Aula grátis</a>
+    </div>
+    <button class="nav-burger" onClick="{{ toggleMenu }}" aria-label="Menu" style="background:none;border:0;padding:8px;cursor:pointer;display:flex;flex-direction:column;gap:5px">
+      <span style="display:block;width:26px;height:2.5px;background:#fff;border-radius:2px"></span>
+      <span style="display:block;width:26px;height:2.5px;background:#fff;border-radius:2px"></span>
+      <span style="display:block;width:26px;height:2.5px;background:#fff;border-radius:2px"></span>
+    </button>
+  </nav>
+
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu" style="position:fixed;inset:0;z-index:55;background:rgba(10,8,7,.97);backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;animation:fadeIn .25s ease">
+      <a href="#projeto" onClick="{{ toggleMenu }}" style="font-family:'Anton',sans-serif;font-size:30px;color:#f3ede6;text-decoration:none;padding:10px">PROJETO</a>
+      <a href="#modalidades" onClick="{{ toggleMenu }}" style="font-family:'Anton',sans-serif;font-size:30px;color:#f3ede6;text-decoration:none;padding:10px">MODALIDADES</a>
+      <a href="#horarios" onClick="{{ toggleMenu }}" style="font-family:'Anton',sans-serif;font-size:30px;color:#f3ede6;text-decoration:none;padding:10px">HORÁRIOS</a>
+      <a href="#conquistas" onClick="{{ toggleMenu }}" style="font-family:'Anton',sans-serif;font-size:30px;color:#f3ede6;text-decoration:none;padding:10px">CONQUISTAS</a>
+      <a href="#contacto" onClick="{{ toggleMenu }}" style="font-family:'Anton',sans-serif;font-size:30px;color:#e8501e;text-decoration:none;padding:10px">CONTACTO</a>
+      <button onClick="{{ toggleMenu }}" aria-label="Fechar" style="position:absolute;top:22px;right:24px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer">×</button>
+    </div>
+  </sc-if>
+
+  <!-- ============ HERO ============ -->
+  <header id="top" style="position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden">
+    <img src="assets/foto1.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,9,.62) 0%,rgba(13,10,9,.35) 38%,rgba(13,10,9,.82) 78%,#0d0a09 100%)"></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(120% 80% at 80% 0%,rgba(232,80,30,.22),transparent 55%)"></div>
+
+    <div style="position:relative;z-index:2;padding:0 22px 8vh;max-width:1180px;margin:0 auto;width:100%">
+      <div style="display:inline-flex;align-items:center;gap:9px;margin-bottom:22px;animation:heroUp .7s .05s both">
+        <span style="width:30px;height:2px;background:#e8501e;display:block"></span>
+        <span style="font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#f0b9a3">Amarante · Portugal</span>
+      </div>
+      <h1 style="font-family:'Anton',sans-serif;margin:0;line-height:.86;letter-spacing:.005em;font-size:clamp(64px,17vw,184px);text-transform:uppercase;color:#fff;text-shadow:0 12px 50px rgba(0,0,0,.5);animation:heroUp .8s .12s both">
+        Faisão<br><span style="color:#e8501e">BJJ</span>
+      </h1>
+      <p style="font-family:'Oswald',sans-serif;font-weight:400;font-size:clamp(18px,4.6vw,30px);line-height:1.25;margin:20px 0 0;max-width:620px;color:#ece3da;animation:heroUp .8s .26s both">
+        Jiu-jitsu para todos,<br><strong style="font-weight:700;color:#fff">transformação para a vida.</strong>
+      </p>
+      <p style="font-size:clamp(15px,3.6vw,18px);line-height:1.55;margin:18px 0 0;max-width:540px;color:#bdb2a8;animation:heroUp .8s .36s both">
+        Disciplina, comunidade e crescimento no tatame. Uma academia com propósito, aberta a todas as idades e a todos os corpos.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;animation:heroUp .8s .46s both">
+        <a href="#contacto" style="display:inline-flex;align-items:center;gap:10px;font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-decoration:none;background:#e8501e;padding:17px 28px;border-radius:100px;box-shadow:0 14px 38px rgba(232,80,30,.4)">
+          Marca a tua aula experimental →
+        </a>
+        <a href="#projeto" style="display:inline-flex;align-items:center;font-family:'Oswald',sans-serif;font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.32);padding:17px 26px;border-radius:100px">
+          O nosso projeto
+        </a>
+      </div>
+    </div>
+    <div style="position:relative;z-index:2;display:flex;justify-content:center;padding-bottom:18px;animation:fadeIn 1s 1s both">
+      <span style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.5)">Scroll</span>
+    </div>
+  </header>
+
+  <!-- ============ PROJETO TERAPÊUTICO (FEATURED) ============ -->
+  <section id="projeto" style="position:relative;background:linear-gradient(180deg,#0d0a09,#150f0c 30%,#1a110d);padding:clamp(72px,12vw,140px) 22px;overflow:hidden">
+    <div style="position:absolute;top:-10%;right:-15%;width:60vw;height:60vw;max-width:680px;max-height:680px;background:radial-gradient(circle,rgba(232,80,30,.16),transparent 65%);pointer-events:none"></div>
+    <div style="position:relative;max-width:1120px;margin:0 auto">
+      <div style="animation:rise both;animation-timeline:view();animation-range:entry 0% cover 22%">
+        <span style="display:inline-block;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:#e8501e;margin-bottom:18px">O coração do projeto</span>
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(38px,8.5vw,86px);line-height:.92;text-transform:uppercase;margin:0;max-width:13ch;color:#fff">
+          Jiu-jitsu que <span style="color:#e8501e">transforma</span> vidas
+        </h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr;gap:clamp(34px,5vw,64px);margin-top:clamp(36px,5vw,60px);align-items:start">
+        <div style="animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 26%">
+          <p style="font-size:clamp(17px,4.3vw,22px);line-height:1.6;color:#e7ddd3;margin:0 0 18px;font-weight:500">
+            Mais do que uma academia, somos um projeto com propósito. Desenvolvemos um programa terapêutico e inclusivo que usa o jiu-jitsu como ferramenta de desenvolvimento para crianças dentro do espectro do autismo.
+          </p>
+          <p style="font-size:clamp(15px,3.8vw,17.5px);line-height:1.7;color:#b7aca2;margin:0">
+            No tatame, cada criança avança ao seu ritmo. O contacto, a repetição e a relação de confiança com o instrutor criam um ambiente seguro onde o progresso acontece — semana após semana, com resultados reais e documentados. Sob a orientação do <strong style="color:#f3ede6">Mestre Faisão (Ronaldo)</strong>, o jiu-jitsu torna-se uma linguagem de crescimento.
+          </p>
+        </div>
+
+        <!-- Results -->
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 30%">
+          <sc-for list="{{ results }}" as="r" hint-placeholder-count="4">
+            <div style="background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(232,80,30,.22);border-radius:16px;padding:20px 18px">
+              <div style="font-family:'Anton',sans-serif;font-size:clamp(15px,4vw,19px);color:#e8501e;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin-bottom:9px">{{ r.title }}</div>
+              <div style="font-size:14px;line-height:1.5;color:#b0a59b">{{ r.desc }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
+      <!-- Big quote -->
+      <figure style="margin:clamp(44px,7vw,80px) 0 0;border-left:4px solid #e8501e;padding:6px 0 6px clamp(20px,4vw,36px);animation:rise both;animation-timeline:view();animation-range:entry 0% cover 24%">
+        <blockquote style="font-family:'Anton',sans-serif;font-size:clamp(26px,6.4vw,58px);line-height:1.02;text-transform:uppercase;margin:0;color:#fff;text-wrap:balance">
+          “Se uma criança não pode aprender da maneira que é ensinada, é melhor ensiná-la da maneira que ela <span style="color:#e8501e">pode aprender</span>.”
+        </blockquote>
+        <figcaption style="font-family:'Oswald',sans-serif;font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#9d9288;margin-top:20px">— Marion Welchmann</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ MODALIDADES ============ -->
+  <section id="modalidades" style="background:#100c0a;padding:clamp(72px,11vw,130px) 22px">
+    <div style="max-width:1180px;margin:0 auto">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:clamp(32px,5vw,52px);animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 20%">
+        <div>
+          <span style="display:block;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:#e8501e;margin-bottom:14px">Para todas as idades</span>
+          <h2 style="font-family:'Anton',sans-serif;font-size:clamp(38px,8vw,78px);line-height:.92;text-transform:uppercase;margin:0;color:#fff">Modalidades</h2>
+        </div>
+        <p style="max-width:340px;font-size:15.5px;line-height:1.6;color:#b0a59b;margin:0">Dos 2 anos ao adulto, há uma turma à tua medida. Escolhe a tua e marca a primeira aula.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
+        <sc-for list="{{ modalidades }}" as="m" hint-placeholder-count="5">
+          <div style="position:relative;border-radius:20px;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid rgba(255,255,255,.07);background:linear-gradient(165deg,#1c1411,#120d0b);animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 28%">
+            <div style="position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(232,80,30,.07) 0 12px,transparent 12px 24px);opacity:.55"></div>
+            <div style="position:absolute;top:18px;left:18px;width:48px;height:48px;border-radius:12px;background:rgba(232,80,30,.16);border:1px solid rgba(232,80,30,.4);display:flex;align-items:center;justify-content:center;font-family:'Anton',sans-serif;font-size:20px;color:#e8501e">{{ m.n }}</div>
+            <div style="position:relative;padding:22px 20px 24px;background:linear-gradient(180deg,transparent,rgba(8,5,4,.85) 55%)">
+              <h3 style="font-family:'Anton',sans-serif;font-size:clamp(26px,5vw,34px);text-transform:uppercase;margin:0 0 4px;color:#fff;line-height:1">{{ m.name }}</h3>
+              <div style="font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#e8501e;margin-bottom:10px">{{ m.age }}</div>
+              <p style="font-size:14px;line-height:1.55;color:#b0a59b;margin:0">{{ m.desc }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HORÁRIOS ============ -->
+  <section id="horarios" style="background:linear-gradient(180deg,#100c0a,#16100d);padding:clamp(72px,11vw,130px) 22px">
+    <div style="max-width:1180px;margin:0 auto">
+      <div style="text-align:center;margin-bottom:clamp(30px,4vw,48px);animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 20%">
+        <span style="display:block;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:#e8501e;margin-bottom:14px">Aulas de Jiu-Jitsu</span>
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(38px,8vw,78px);line-height:.92;text-transform:uppercase;margin:0;color:#fff">Horários</h2>
+        <p style="font-size:14px;color:#8c827a;margin:14px 0 0">Desliza para o lado para ver todos os dias →</p>
+      </div>
+
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:18px;border:1px solid rgba(255,255,255,.08)">
+        <div style="min-width:880px">
+          <!-- header -->
+          <div style="display:grid;grid-template-columns:96px repeat(6,1fr);background:#e8501e">
+            <div style="padding:14px 12px;font-family:'Oswald',sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#fff">Idade</div>
+            <sc-for list="{{ days }}" as="d" hint-placeholder-count="6">
+              <div style="padding:14px 12px;font-family:'Oswald',sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-align:center;border-left:1px solid rgba(255,255,255,.18)">{{ d }}</div>
+            </sc-for>
+          </div>
+          <!-- rows -->
+          <sc-for list="{{ schedule }}" as="row" hint-placeholder-count="5">
+            <div style="display:grid;grid-template-columns:96px repeat(6,1fr);border-top:1px solid rgba(255,255,255,.07)">
+              <div style="padding:16px 12px;background:rgba(255,255,255,.035);display:flex;flex-direction:column;justify-content:center">
+                <div style="font-family:'Oswald',sans-serif;font-weight:700;font-size:14px;color:#fff;line-height:1.1">{{ row.age }}</div>
+                <div style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#e8501e;margin-top:3px">{{ row.tag }}</div>
+              </div>
+              <sc-for list="{{ row.cells }}" as="c" hint-placeholder-count="6">
+                <div style="border-left:1px solid rgba(255,255,255,.06);min-height:72px;padding:8px">
+                  <sc-if value="{{ c.on }}" hint-placeholder-val="{{ true }}">
+                    <div style="height:100%;border-radius:10px;background:rgba(232,80,30,.13);border:1px solid rgba(232,80,30,.32);padding:9px 8px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+                      <div style="font-family:'Oswald',sans-serif;font-weight:700;font-size:13px;color:#fff;line-height:1.15">{{ c.t }}</div>
+                      <div style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#f0a988;margin-top:4px">{{ c.label }}</div>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ c.off }}" hint-placeholder-val="{{ false }}">
+                    <div style="height:100%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.13);font-size:18px">·</div>
+                  </sc-if>
+                </div>
+              </sc-for>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <p style="font-size:13.5px;color:#8c827a;text-align:center;margin:18px 0 0">Sábado: aula <strong style="color:#e8501e">OPEN</strong> para todos os níveis · Horário matinal de adulto às 06:45h</p>
+    </div>
+  </section>
+
+  <!-- ============ CONQUISTAS ============ -->
+  <section id="conquistas" style="position:relative;background:#0d0a09;padding:clamp(72px,11vw,130px) 22px;overflow:hidden">
+    <div style="max-width:1120px;margin:0 auto">
+      <div style="animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 20%">
+        <span style="display:block;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:#e8501e;margin-bottom:14px">Dentro e fora de casa</span>
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(38px,8vw,78px);line-height:.92;text-transform:uppercase;margin:0;color:#fff;max-width:14ch">Conquistas <span style="color:#e8501e">no tatame</span></h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:clamp(34px,5vw,52px) 0 0">
+        <sc-for list="{{ stats }}" as="s" hint-placeholder-count="3">
+          <div style="border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:26px 20px;background:linear-gradient(160deg,rgba(255,255,255,.04),transparent);animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 30%">
+            <div style="font-family:'Anton',sans-serif;font-size:clamp(40px,9vw,62px);line-height:.9;color:#e8501e">{{ s.num }}</div>
+            <div style="font-family:'Oswald',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;color:#cfc6bd;margin-top:8px">{{ s.label }}</div>
+          </div>
+        </sc-for>
+      </div>
+
+      <div style="margin-top:18px;border:1px solid rgba(232,80,30,.25);border-radius:18px;padding:clamp(24px,4vw,38px);background:linear-gradient(150deg,rgba(232,80,30,.1),rgba(232,80,30,.02));animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 28%">
+        <p style="font-family:'Oswald',sans-serif;font-weight:500;font-size:clamp(17px,4vw,24px);line-height:1.45;margin:0;color:#f3ede6">
+          Os nossos atletas marcam presença em competições a nível <strong style="color:#e8501e">nacional e internacional</strong> — incluindo o <strong style="color:#fff">1.º Open de Castelo Branco</strong>, com excelentes resultados em diferentes categorias.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section style="background:#100c0a;padding:clamp(60px,9vw,110px) 0 clamp(72px,11vw,130px)">
+    <div style="max-width:1180px;margin:0 auto;padding:0 22px">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:28px;animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 20%">
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(34px,7vw,66px);line-height:.92;text-transform:uppercase;margin:0;color:#fff">Galeria</h2>
+        <span style="font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c827a">Fotos da academia</span>
+      </div>
+    </div>
+    <div class="gal" style="padding:0 22px;max-width:1180px;margin:0 auto">
+      <div class="gal-row">
+        <div class="gal-tile" style="flex:1.5 1 0;aspect-ratio:1.5"><img src="assets/foto-medalhas.jpg" alt="Atletas Faisão BJJ com medalhas em competição" style="object-position:50% 26%"></div>
+        <div class="gal-tile" style="flex:1 1 0;aspect-ratio:1"><img src="assets/foto-correr.jpg" alt="Crianças a correr no tatame em kimono" style="object-position:50% 32%"></div>
+        <div class="gal-tile" style="flex:0.8 1 0;aspect-ratio:0.8"><img src="assets/foto-colo.jpg" alt="Momento em família no tatame" style="object-position:50% 30%"></div>
+      </div>
+      <div class="gal-row">
+        <div class="gal-tile" style="flex:1.5 1 0;aspect-ratio:1.5"><img src="assets/foto-podio.jpg" alt="Faisão BJJ no 1.º Open de Castelo Branco" style="object-position:50% 30%"></div>
+        <div class="gal-tile" style="flex:1.5 1 0;aspect-ratio:1.5"><img src="assets/foto-wrestling.png" alt="Crianças a treinar jiu-jitsu" style="object-position:50% 42%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCALIZAÇÃO + CONTACTO ============ -->
+  <section id="contacto" style="position:relative;background:linear-gradient(180deg,#100c0a,#0a0706);padding:clamp(72px,11vw,140px) 22px clamp(40px,6vw,60px);overflow:hidden">
+    <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:120vw;height:300px;background:radial-gradient(60% 100% at 50% 0%,rgba(232,80,30,.18),transparent 70%);pointer-events:none"></div>
+    <div style="position:relative;max-width:1120px;margin:0 auto">
+      <div style="text-align:center;animation:riseSm both;animation-timeline:view();animation-range:entry 0% cover 24%">
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(40px,9.5vw,108px);line-height:.9;text-transform:uppercase;margin:0;color:#fff">Marca a tua<br><span style="color:#e8501e">aula experimental</span></h2>
+        <p style="font-size:clamp(16px,4vw,20px);line-height:1.55;color:#bdb2a8;max-width:520px;margin:22px auto 0">A primeira aula é o primeiro passo. Vem conhecer o tatame, a equipa e o ambiente — sem compromisso.</p>
+        <a href="https://wa.me/351913491978" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:#fff;text-decoration:none;background:#e8501e;padding:19px 34px;border-radius:100px;box-shadow:0 16px 44px rgba(232,80,30,.42)">Falar no WhatsApp →</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:clamp(40px,6vw,64px)">
+        <div style="border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:26px 24px;background:rgba(255,255,255,.025)">
+          <div style="font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#e8501e;margin-bottom:10px">Localização</div>
+          <div style="font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;color:#fff;line-height:1.25">Tâmega Park</div>
+          <div style="font-size:15px;color:#b0a59b;margin-top:6px;line-height:1.5">Amarante — IET<br>Instituto Empresarial do Tâmega</div>
+        </div>
+        <div style="border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:26px 24px;background:rgba(255,255,255,.025)">
+          <div style="font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#e8501e;margin-bottom:10px">Contactos</div>
+          <a href="https://wa.me/351913491978" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;color:#fff">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="#e8501e" style="flex:none"><path d="M12 2a9.9 9.9 0 00-8.5 15l-1.3 4.8 4.9-1.3A9.9 9.9 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.3 7.3 0 01-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c.6.3 1.1.4 1.5.5a3.6 3.6 0 001.6.1 2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+            913 491 978
+          </a>
+          <a href="mailto:desporto.inclusivo@gmail.com" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;color:#fff;margin-top:11px;word-break:break-all">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" style="flex:none"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="#e8501e" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6 8.5-6" stroke="#e8501e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            desporto.inclusivo@gmail.com
+          </a>
+          <div style="font-size:14px;color:#b0a59b;margin-top:10px">Instrutor Faisão · Ronaldo</div>
+        </div>
+        <div style="border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:26px 24px;background:rgba(255,255,255,.025)">
+          <div style="font-family:'Oswald',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#e8501e;margin-bottom:10px">Redes</div>
+          <div style="display:flex;flex-direction:column;gap:11px">
+            <a href="https://instagram.com/faisao.bjj" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:11px;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;color:#fff;text-decoration:none">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" style="flex:none"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="#e8501e" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" stroke="#e8501e" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.3" fill="#e8501e"/></svg>
+              @faisao.bjj
+            </a>
+            <a href="https://facebook.com/faisaojj" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:11px;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;color:#fff;text-decoration:none">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="#e8501e" style="flex:none"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3.2h2.8V22h3.5v-10.3h2.7l.4-3.2H14z"/></svg>
+              faisaojj
+            </a>
+            <a href="https://www.youtube.com/@faisaobjj" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:11px;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;color:#fff;text-decoration:none">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="#e8501e" style="flex:none"><path d="M22.5 7.2c-.25-1-1-1.75-2-2C18.7 4.7 12 4.7 12 4.7s-6.7 0-8.5.5c-1 .25-1.75 1-2 2C1 9 1 12 1 12s0 3 .5 4.8c.25 1 1 1.75 2 2 1.8.5 8.5.5 8.5.5s6.7 0 8.5-.5c1-.25 1.75-1 2-2 .5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg>
+              @faisaobjj
+            </a>
+            <a href="https://www.tiktok.com/@faisaobjj" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:11px;font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;color:#fff;text-decoration:none">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="#e8501e" style="flex:none"><path d="M16.5 2.5c.3 2.3 1.6 3.7 3.9 3.85v2.65c-1.35.13-2.53-.31-3.9-1.14v5.04c0 6.4-7 8.4-9.8 3.82-1.8-2.95-.7-8.13 5.1-8.34v2.8c-.44.07-.91.18-1.34.33-1.3.44-2.03 1.26-1.83 2.71.39 2.78 5.5 3.6 5.07-1.83V2.5h2.8z"/></svg>
+              @faisaobjj
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="background:#0a0706;border-top:1px solid rgba(255,255,255,.07);padding:34px 22px;text-align:center">
+    <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px">
+      <img src="assets/logo.png" alt="Faisão BJJ" style="width:34px;height:34px;border-radius:50%">
+      <span style="font-family:'Anton',sans-serif;font-size:18px;letter-spacing:.04em;color:#fff">FAISÃO<span style="color:#e8501e">BJJ</span></span>
+    </div>
+    <p style="font-size:13px;color:#6a625b;margin:0;line-height:1.6">Tâmega Park, Amarante — IET · © 2026 Faisão BJJ<br>Jiu-jitsu para todos, transformação para a vida.</p>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, scrolled: false };
+
+  componentDidMount() {
+    this._onScroll = () => {
+      const s = window.scrollY > 40;
+      if (s !== this.state.scrolled) this.setState({ scrolled: s });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+  }
+
+  renderVals() {
+    const on = (t, label) => ({ on: true, off: false, t, label });
+    const off = { on: false, off: true };
+
+    return {
+      menuOpen: this.state.menuOpen,
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      navBg: this.state.scrolled ? 'rgba(13,10,9,.92)' : 'rgba(13,10,9,0)',
+      navBorder: this.state.scrolled ? 'rgba(255,255,255,.08)' : 'rgba(255,255,255,0)',
+
+      results: [
+        { title: 'Regulação emocional', desc: 'Mais calma, foco e gestão da frustração dentro e fora do tatame.' },
+        { title: 'Coordenação motora', desc: 'Equilíbrio, força e consciência corporal que evoluem a cada aula.' },
+        { title: 'Autoestima', desc: 'Cada conquista — por mais pequena — constrói confiança real.' },
+        { title: 'Interação social', desc: 'Contacto, partilha e pertença a uma equipa que acolhe.' },
+      ],
+
+      modalidades: [
+        { n: '01', name: 'Baby', age: '2 – 4 anos', desc: 'Primeiro contacto com o tatame através do jogo e do movimento.' },
+        { n: '02', name: 'Iniciados', age: '5 – 13 anos', desc: 'Fundamentos do jiu-jitsu, disciplina e espírito de equipa.' },
+        { n: '03', name: 'Avançados', age: '5 – 13 anos', desc: 'Técnica, ritmo de competição e progressão de graduações.' },
+        { n: '04', name: 'Adulto', age: 'Todos os níveis', desc: 'Treino completo, do iniciante ao praticante experiente.' },
+        { n: '05', name: 'Feminino', age: 'Turma dedicada', desc: 'Espaço seguro e forte, focado na mulher no tatame.' },
+      ],
+
+      days: ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'],
+
+      schedule: [
+        { age: '2–4 anos', tag: 'Baby', cells: [
+          on('17:45 – 18:30', 'Baby 2'), on('17:30 – 18:15', 'Baby'),
+          on('18:00 – 18:45', 'Baby 2'), on('17:30 – 18:15', 'Baby'), off, off,
+        ]},
+        { age: '5–13 anos', tag: 'Iniciados', cells: [
+          on('18:30 – 19:30', 'Iniciados'), off, off, off,
+          on('18:30 – 19:30', 'Iniciados'), off,
+        ]},
+        { age: '5–13 anos', tag: 'Avançados', cells: [
+          off, on('18:30 – 19:30', 'Avançados'), off,
+          on('18:30 – 19:30', 'Avançados'), off, off,
+        ]},
+        { age: 'Adulto', tag: 'Todos', cells: [
+          on('06:45 – 08:00', 'Adulto'), on('19:30 – 20:30', 'Adulto'),
+          on('06:45 – 08:00', 'Adulto'), on('19:30 – 20:30', 'Adulto'),
+          on('06:45 – 08:00', 'Adulto'), on('10:30 – 11:45', 'Open'),
+        ]},
+        { age: 'Feminino', tag: 'Mulheres', cells: [
+          on('19:30 – 20:30', 'Feminino'), off,
+          on('19:30 – 20:30', 'Feminino'), off, off, off,
+        ]},
+      ],
+
+      stats: [
+        { num: 'Nac.', label: 'Competições a nível nacional' },
+        { num: 'Int.', label: 'Representação internacional' },
+        { num: '1.º', label: 'Open de Castelo Branco' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
